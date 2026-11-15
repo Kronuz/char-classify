@@ -142,6 +142,8 @@ evidence. [docs/perf/README.md](docs/perf/README.md) has every row, the scanners
 
 ## 📚 Documentation
 
+- [Before the Program Runs](https://kronuz.github.io/blog/compile-time-magic/):
+  the Familiars post on why it exists and how it works.
 - [docs/API.md](docs/API.md): every predicate, conversion, scanner and the escaping kernel.
 - [ARCHITECTURE.md](ARCHITECTURE.md): the tables, the block scanners and the kernel.
 - [docs/perf/README.md](docs/perf/README.md): the full benchmark tables.
